@@ -1,4 +1,4 @@
-# strata
+# Strata (WIP)
 
 A CLI tool that analyzes a codebase and produces a structured health report.
 
